@@ -1,3 +1,8 @@
+NAMA : CEVA RIZKY FADILLAH
+NIM  : 231011402554
+KELAS: 06TPLE006
+
+
 # Tugas Proyek Akhir — Representasi Tahapan Kompilasi
 ### Konstruksi yang Dipilih: **Perulangan (While Loop)**
 
